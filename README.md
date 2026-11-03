@@ -1,35 +1,22 @@
 # Margeaux Corrigan
 
-Electrical engineering student at Brown University, Class of 2029. I build embedded
-systems from the register level up: bare-metal C and Ada, no vendor HAL, verified on
-real hardware.
+Electrical engineering student at Brown University, Class of 2029. I build embedded systems from the register level up: bare-metal C and Ada, written against the datasheet and verified on real hardware.
 
-**Now:** test infrastructure for the driver stack below (host-side unit tests, a pytest
-hardware-in-the-loop harness, CI), then a custom flight computer to run it.
+## Projects
 
-### Projects
+**[Bare-Metal-Drivers](https://github.com/MargXX/Bare-Metal-Drivers)**: portable C driver stack (GPIO, SysTick, UART, I2C, BMP390) running on two MCUs. No HAL on the RP2040; on the STM32G431, a hand-written startup path and 144 MHz clock tree, with ST's HAL as the UART/I2C backend behind the same public headers. Host-side unit tests with link-time fakes; GitHub Actions cross-compiles both targets and runs the suite on every push. Hardware verification also found a BMP390 datasheet discrepancy, documented in the repo.
 
-**[Bare-Metal-Drivers](https://github.com/MargXX/Bare-Metal-Drivers)**
-From-scratch C drivers for the RP2040, written against the datasheet. GPIO, SysTick,
-UART, I2C, and BMP390 complete and hardware-verified with a logic analyzer and OpenOCD.
-Platform layer isolates register maps for a future STM32 port.
+**Multi-Sensor Data Logger (Ada)**: bare-metal Ada firmware for an RP2040 payload, built as sole developer. Reads an LSM9DS1 and BMP390 over I2C and logs to W25Q128 SPI flash. Ran 25 hours unattended with no dropped records, including a live high-power rocket flight through a boost past the IMU's 16 G range.
 
-**[IREC 2025-2026 Payload Firmware](https://github.com/Brown-Rocketry/IREC-2025-2026/tree/main/terrarium_pico)**
-Bare-metal Ada flight data logger on an RP2040, built as sole developer. Polls an LSM9DS1 and BMP390 over I2C and
-logs to W25Q128 SPI flash. Flew on a live high-power launch and logged 25 hours of
-sensor data, including flight loads above 16 G.
+**[margxx.github.io](https://margxx.github.io)**: portfolio with build photos and project writeups.
 
-**[margxx.github.io](https://margxx.github.io)**
-Portfolio with build photos, flight data plots, and project writeups.
+## Skills
 
-### Skills
+- **Embedded:** bare-metal C and Ada, RP2040, STM32G4, Arm Cortex-M0+/M4F, I2C, SPI, UART, interrupts
+- **Test & verification:** Unity/CTest, pytest, GitHub Actions CI, OpenOCD, CMSIS-DAP/SWD, Saleae logic analyzer (sigrok/PulseView)
+- **Hardware:** KiCad schematics and PCB layout, soldering, SolidWorks, Fusion 360, FEA
+- **Toolchain:** arm-none-eabi-gcc, GNAT ARM, Alire, CMake, Git
 
-- **Embedded:** bare-metal C and Ada, RP2040, STM32, I2C, SPI, UART, interrupts
-- **Verification:** Saleae logic analyzer (sigrok/PulseView), OpenOCD, CMSIS-DAP
-- **Hardware:** KiCad schematics, soldering, SolidWorks, Fusion 360, FEA
-- **Toolchain:** GNAT ARM, Alire, CMake, Git
+Embedded firmware mentee with AdaCore (bare-metal Ada on STM32G431). UTRA research fellow, Brown Interactive 3D Vision & Learning Lab. Incoming Avionics Systems Engineering co-op at GE Aerospace (Fall 2027).
 
-Embedded firmware mentee with AdaCore (bare-metal Ada on STM32G431). UTRA research
-fellow, Brown Interactive 3D Vision & Learning Lab.
-
-margeaux_corrigan@brown.edu · [LinkedIn](https://www.linkedin.com/in/margeaux-corrigan/)
+margeauxcorrigan@gmail.com · [LinkedIn](https://www.linkedin.com/in/margeaux-corrigan/)
