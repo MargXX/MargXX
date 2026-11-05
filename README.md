@@ -6,7 +6,7 @@ Electrical engineering student at Brown University, Class of 2029. I build embed
 
 **[Bare-Metal-Drivers](https://github.com/MargXX/Bare-Metal-Drivers)**: portable C driver stack (GPIO, SysTick, UART, I2C, BMP390) running on two MCUs. No HAL on the RP2040; on the STM32G431, a hand-written startup path and 144 MHz clock tree, with ST's HAL as the UART/I2C backend behind the same public headers. Host-side unit tests with link-time fakes; GitHub Actions cross-compiles both targets and runs the suite on every push. Hardware verification also found a BMP390 datasheet discrepancy, documented in the repo.
 
-**Multi-Sensor Data Logger (Ada)**: bare-metal Ada firmware for an RP2040 payload, built as sole developer. Reads an LSM9DS1 and BMP390 over I2C and logs to W25Q128 SPI flash. Ran 25 hours unattended with no dropped records, including a live high-power rocket flight through a boost past the IMU's 16 G range.
+**[Multi-Sensor Data Logger (Ada)](https://github.com/Brown-Rocketry/IREC-2025-2026/tree/main/terrarium_pico)**: bare-metal Ada firmware for an RP2040 payload, built as sole developer. Reads an LSM9DS1 and BMP390 over I2C and logs to W25Q128 SPI flash. Ran 25 hours unattended with no dropped records, including a live high-power rocket flight through a boost past the IMU's 16 G range.
 
 **[margxx.github.io](https://margxx.github.io)**: portfolio with build photos and project writeups.
 
