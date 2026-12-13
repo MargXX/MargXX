@@ -22,6 +22,6 @@ Electrical engineering student at Brown University, Class of 2029. I build embed
 - Incoming Avionics Systems Engineering co-op at GE Aerospace (Fall 2027)
 - UTRA research fellow, Brown Interactive 3D Vision & Learning Lab
 - Embedded firmware mentee with AdaCore
-- Co-President, Brown Rocketry Club; CubeSat antenna design and test with Brown Space Engineering
+- Co-President, Brown Rocketry Club; CubeSat antenna testing and characterization with Brown Space Engineering
 
 margeauxcorrigan@gmail.com · [LinkedIn](https://www.linkedin.com/in/margeaux-corrigan/)
